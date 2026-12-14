@@ -8,6 +8,13 @@
 
 
 
+
+## 0.1.61
+
+### Fixed
+
+- Ship MDX in the production image
+
 ## 0.1.60
 
 ### Added
